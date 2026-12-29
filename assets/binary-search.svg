@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" aria-labelledby="title desc">
+<title id="title">Binary search for 21</title>
+<desc id="desc">Check 13, then 34, then 21. The remaining search space shrinks from seven numbers to three to one.</desc>
+<rect width="960" height="326" rx="20" fill="#0c1829"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="38" y="52" fill="#f1f6ff" font-size="28" font-weight="bold">Binary search</text>
+<text x="917" y="50" text-anchor="end" font-family="DejaVu Sans Mono, monospace" fill="#6ce6c4" font-size="19">target = 21</text>
+<path d="M38 74H922" stroke="#2e4159"/>
+<g transform="translate(0 96)" font-family="DejaVu Sans Mono, monospace" font-size="21">
+<text x="40" y="34" fill="#92a9c8">01</text>
+<rect x="104" width="74" height="52" rx="9" fill="#263c57"/>
+<text x="141" y="34" text-anchor="middle" font-weight="normal" fill="#f2f6fd">2</text>
+<rect x="190" width="74" height="52" rx="9" fill="#263c57"/>
+<text x="227" y="34" text-anchor="middle" font-weight="normal" fill="#f2f6fd">5</text>
+<rect x="276" width="74" height="52" rx="9" fill="#263c57"/>
+<text x="313" y="34" text-anchor="middle" font-weight="normal" fill="#f2f6fd">8</text>
+<rect x="362" width="74" height="52" rx="9" fill="#ffd293"/>
+<text x="399" y="34" text-anchor="middle" font-weight="bold" fill="#0c1829">13</text>
+<rect x="448" width="74" height="52" rx="9" fill="#263c57"/>
+<text x="485" y="34" text-anchor="middle" font-weight="normal" fill="#f2f6fd">21</text>
+<rect x="534" width="74" height="52" rx="9" fill="#263c57"/>
+<text x="571" y="34" text-anchor="middle" font-weight="normal" fill="#f2f6fd">34</text>
+<rect x="620" width="74" height="52" rx="9" fill="#263c57"/>
+<text x="657" y="34" text-anchor="middle" font-weight="normal" fill="#f2f6fd">55</text>
+<text x="737" y="34" font-size="20" fill="#ffdfab">13 &lt; 21  →</text></g>
+<g transform="translate(0 168)" font-family="DejaVu Sans Mono, monospace" font-size="21">
+<text x="40" y="34" fill="#92a9c8">02</text>
+<rect x="104" width="74" height="52" rx="9" fill="#142338"/>
+<text x="141" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">2</text>
+<rect x="190" width="74" height="52" rx="9" fill="#142338"/>
+<text x="227" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">5</text>
+<rect x="276" width="74" height="52" rx="9" fill="#142338"/>
+<text x="313" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">8</text>
+<rect x="362" width="74" height="52" rx="9" fill="#142338"/>
+<text x="399" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">13</text>
+<rect x="448" width="74" height="52" rx="9" fill="#263c57"/>
+<text x="485" y="34" text-anchor="middle" font-weight="normal" fill="#f2f6fd">21</text>
+<rect x="534" width="74" height="52" rx="9" fill="#ffd293"/>
+<text x="571" y="34" text-anchor="middle" font-weight="bold" fill="#0c1829">34</text>
+<rect x="620" width="74" height="52" rx="9" fill="#263c57"/>
+<text x="657" y="34" text-anchor="middle" font-weight="normal" fill="#f2f6fd">55</text>
+<text x="737" y="34" font-size="20" fill="#ffdfab">34 &gt; 21  ←</text></g>
+<g transform="translate(0 240)" font-family="DejaVu Sans Mono, monospace" font-size="21">
+<text x="40" y="34" fill="#92a9c8">03</text>
+<rect x="104" width="74" height="52" rx="9" fill="#142338"/>
+<text x="141" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">2</text>
+<rect x="190" width="74" height="52" rx="9" fill="#142338"/>
+<text x="227" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">5</text>
+<rect x="276" width="74" height="52" rx="9" fill="#142338"/>
+<text x="313" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">8</text>
+<rect x="362" width="74" height="52" rx="9" fill="#142338"/>
+<text x="399" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">13</text>
+<rect x="448" width="74" height="52" rx="9" fill="#6ce6c4"/>
+<text x="485" y="34" text-anchor="middle" font-weight="bold" fill="#0c1829">21</text>
+<rect x="534" width="74" height="52" rx="9" fill="#142338"/>
+<text x="571" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">34</text>
+<rect x="620" width="74" height="52" rx="9" fill="#142338"/>
+<text x="657" y="34" text-anchor="middle" font-weight="normal" fill="#7388a6">55</text>
+<text x="737" y="34" font-size="20" fill="#6ce6c4">21 found</text></g>
+</g></svg>
