@@ -9,5 +9,5 @@
 **[Which 21 did you find?](notes/binary-search.md)**  
 A binary search can return the right value at the wrong position. A short trace in Python and a C implementation that finds the first match.
 
-**[Python coursework](https://github.com/Kabir0796/Python-mini-project)**  
+**[Python coursework](https://github.com/Kabir0797/Python-mini-project)**  
 Five assignments, from an in-memory register to a dashboard for grades and attendance.
