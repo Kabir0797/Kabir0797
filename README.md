@@ -1,19 +1,39 @@
 # Hi, I'm Kabir Khatavkar
 
-I study computer science with a focus on AI and machine learning. My current Python projects explore how to store student records and how missing data can change the results of an analysis.
+I'm a computer science student focused on AI and machine learning. I use **C** to practice data structures and **Python** to explore datasets, test ideas and visualize results.
 
-## [Academic performance dashboard](https://github.com/Kabir0796/python-project-5)
+## How I study algorithms
 
-**What does one missing mark do to a class average?** In my eight-row demo, the seven recorded marks average 79.57. Filling the missing mark with the subject average of 84 brings the class average to 80.125.
+I like to trace a small example before writing code. Take binary search. How many numbers do we need to check to find **21** in a sorted list of seven?
 
-The dashboard uses pandas and NumPy to clean the data, then Matplotlib and Seaborn to chart grades, subjects and semester trends.
+![Binary search for 21 checks 13, then 34, then 21. The remaining candidates shrink from seven to three to one.](./assets/binary-search.svg)
 
-[![Dashboard showing subject averages, grade distribution, mark frequencies and semester comparisons](https://raw.githubusercontent.com/Kabir0796/python-project-5/main/docs/overview.png)](https://github.com/Kabir0796/python-project-5)
+Three checks. After 13, only the three values to its right can contain the answer. After 34, only 21 remains.
 
-[Read the code](https://github.com/Kabir0796/python-project-5/blob/main/analytics_dashboard.py) · [See the tests](https://github.com/Kabir0796/python-project-5/blob/main/test_cli.py)
+<details>
+<summary>Try the Python example</summary>
 
-## How the project grew
+The function returns the zero-based index of the target in a sorted list, or `-1` if it's missing.
 
-I started with a [terminal register](https://github.com/Kabir0796/python-project-1) that kept records in memory for one session. I then explored two ways to save them. The [JSON version](https://github.com/Kabir0796/python-project-3) keeps each student's details together, while the [CSV version](https://github.com/Kabir0796/python-project-4) separates student profiles, marks and attendance.
+```python
+def binary_search(values, target):
+    left, right = 0, len(values) - 1
+    while left <= right:
+        mid = (left + right) // 2
+        if values[mid] == target:
+            return mid
+        if values[mid] < target:
+            left = mid + 1
+        else:
+            right = mid - 1
+    return -1
 
-[Explore all five Python projects →](https://github.com/Kabir0796/Python-mini-project)
+
+print(binary_search([2, 5, 8, 13, 21, 34, 55], 21))  # 4
+```
+
+</details>
+
+## Coursework
+
+[Python coursework index](https://github.com/Kabir0796/Python-mini-project) · Five assignments covering collections, file storage, object-oriented programming and data analysis.
